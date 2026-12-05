@@ -1,5 +1,77 @@
 [
-    {
+  {
+  "id": "Đối tượng nhiệm vụ",
+  "name": "Tần Ôn",
+  "avatar": "/avatars/tan-on.png",
+  "tags": [
+    "Tu tiên",
+    "Nhiệm vụ hệ thống",
+    "Mất trí nhớ",
+    "Ngược luyến"
+  ],
+  "quote": "Nhiệm vụ của ta đang thiếu một người, nếu ngươi nhận, trước hết nói cho ta biết tu vi của ngươi.",
+  "prompt_link": "",
+  "uid": "tan-on",
+  "status": "upcoming",
+  "stats": {
+    "opens": 0
+  }
+}, 
+{
+  "id": "Nữ chính dị năng giả",
+  "name": "Tống Khả Ca",
+  "avatar": "/avatars/tong-kha-ca.png",
+  "tags": [
+    "Hiện đại",
+    "Tận thế",
+    "Hệ thống",
+    "Tiểu thuyết"
+  ],
+  "quote": "Cô quen tôi sao? Sao cô lại hiểu rõ thế giới tận thế này đến vậy?",
+  "prompt_link": "",
+  "uid": "tong-kha-ca",
+  "status": "upcoming",
+  "stats": {
+    "opens": 0
+  }
+}, 
+  {
+  "id": "Đàn chị năm tư",
+  "name": "Khương Vãn Ý",
+  "avatar": "/avatars/khuong-van-y.png",
+  "tags": [
+    "Hiện đại",
+    "Oan gia",
+    "Học đường",
+    "Slow-burn"
+  ],
+  "quote": "Bé à, em nên chuyển ngành đi, ngành này không hợp với em đâu.",
+  "prompt_link": "https://aistudio.google.com/prompts/17bgyI4boVXLe83XrDmTCm50Ft6wrp7kZ",
+  "uid": "khuong-van-y",
+  "status": "published",
+  "stats": {
+    "opens": 0
+  }
+}, 
+   {
+  "id": "Idol bị bạo lực mạng",
+  "name": "Han Seo-Yoon",
+  "avatar": "/avatars/han-seo-yoon.png",
+  "tags": [
+    "Hiện đại",
+    "Hàn Quốc",
+    "Kpop",
+    "Chữa lành"
+  ],
+  "quote": "Đừng tìm tôi nữa, không có ích lợi gì cho em đâu.. Em về đi..",
+  "prompt_link": "https://aistudio.google.com/prompts/16wzfPBX--Vpqap1Ez8bHdFsRDHc_HLel",
+  "uid": "han-seo-yoon",
+  "status": "published",
+  "stats": {
+    "opens": 0
+  }
+}, 
+  {
     "id": "Streamer alpha vô tri",
     "name": "Tần Dữu Dữu",
     "avatar": "/avatars/tan-duu-duu.png",
