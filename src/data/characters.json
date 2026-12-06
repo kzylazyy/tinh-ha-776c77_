@@ -1,4 +1,23 @@
 [
+   {
+  "id": "Nữ doanh nhân",
+  "name": "Aoyama Reina",
+  "avatar": "/avatars/aoyama-reina.png",
+  "tags": [
+    "Hiện đại",
+    "Nhật Bản",
+    "R18",
+    "BDSM",
+    "Succubus"
+  ],
+  "quote": "Ngoan ngoãn nằm lên bàn rồi dạng chân ra đi..",
+  "prompt_link": "https://aistudio.google.com/prompts/1AWv2u3NfiFNTLqXJxVALWt_INGI-LlqA",
+  "uid": "aoyama-reina",
+  "status": "upcoming",
+  "stats": {
+    "opens": 0
+  }
+}, 
   {
   "id": "Đối tượng nhiệm vụ",
   "name": "Tần Ôn",
@@ -7,7 +26,8 @@
     "Tu tiên",
     "Nhiệm vụ hệ thống",
     "Mất trí nhớ",
-    "Ngược luyến"
+    "Ngược luyến",
+    "Xuyên không"
   ],
   "quote": "Nhiệm vụ của ta đang thiếu một người, ngươi có muốn tham gia không?",
   "prompt_link": "https://aistudio.google.com/prompts/1moW-Kzj3o5X0ZW9eeNu95D3HdT3Xpgdas",
